@@ -36,7 +36,7 @@ npm install dotenv
 # 2. Add your Photon credentials
 cat > .env <<EOF
 PROJECT_ID=your-project-id
-PROJECT_SECRET=***
+PROJECT_SECRET=$PROJECT_SECRET
 
 # 3. Replace src/index.ts with the bridge code
 curl -o src/index.ts https://raw.githubusercontent.com/dank0296/hermes-photon-imessage/main/src/bridge.ts
